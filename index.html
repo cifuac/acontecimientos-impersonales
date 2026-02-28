@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Acontecimientos Impersonales — Rancière × Woolf</title>
+    <meta name="description"
+        content="Exploración interactiva de los acontecimientos impersonales en la ficción moderna según Jacques Rancière.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20260228i">
+</head>
+
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-ring">
+                <div class="ring r1"></div>
+                <div class="ring r2"></div>
+                <div class="ring r3"></div>
+            </div>
+            <p class="loader-text">«la lluvia anárquica de átomos»</p>
+        </div>
+    </div>
+
+    <!-- ========== NAV ========== -->
+    <nav id="nav" class="nav">
+        <div class="nav-logo nav-logo--ghost" aria-hidden="true"></div>
+        <div class="nav-links" id="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">Inicio</a>
+            <a href="#section-1" class="nav-link" data-section="section-1">Qué son</a>
+            <a href="#section-2" class="nav-link" data-section="section-2">Oposiciones</a>
+            <a href="#section-3" class="nav-link" data-section="section-3">Estética</a>
+            <a href="#section-4" class="nav-link" data-section="section-4">Política</a>
+            <a href="#citas" class="nav-link" data-section="citas">Átomos</a>
+        </div>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <header id="hero" class="hero section">
+        <div class="hero-gradient-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-in">
+                <span class="badge-dot"></span>Jacques Rancière · Virginia Woolf
+            </div>
+            <h1 class="hero-title animate-in">
+                Los Acontecimientos<br>
+                <span class="gradient-text">Impersonales</span>
+            </h1>
+            <p class="hero-subtitle animate-in">en la Ficción Moderna</p>
+            <div class="hero-divider animate-in"><span></span><span></span><span></span></div>
+            <p class="hero-quote animate-in">«Sucesos sensibles liberados por entero<br>de la tiranía de los fines
+                humanos»</p>
+
+            <div class="hero-motif animate-in" aria-hidden="true">
+                <span class="hero-atom-system hero-atom-system--objeto"><span
+                        class="hero-motif-atom hero-motif-atom--objeto"></span></span>
+                <span class="hero-atom-system hero-atom-system--persona"><span
+                        class="hero-motif-atom hero-motif-atom--persona"></span></span>
+                <span class="hero-atom-system hero-atom-system--acontecimiento"><span
+                        class="hero-motif-atom hero-motif-atom--acontecimiento"></span></span>
+                <span class="hero-atom-system hero-atom-system--mixto"><span
+                        class="hero-motif-atom hero-motif-atom--mixto"></span></span>
+            </div>
+
+            <a href="#section-1" class="hero-cta animate-in">
+                Explorar
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                </svg>
+            </a>
+
+            <!-- Hero illustration -->
+            <div class="hero-illustration animate-in">
+                <img src="images/atoms_rain.png" alt="Lluvia de átomos — ilustración acuarela" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== SECTION 1: QUÉ SON ========== -->
+    <section id="section-1" class="section">
+        <div class="section-glow glow-teal"></div>
+        <div class="container">
+            <div class="section-header animate-in">
+                <div class="section-chip chip--teal">01 — Definición</div>
+                <h2 class="section-title">¿Qué son los<br>Acontecimientos <span
+                        class="gradient-text-teal">Impersonales</span>?</h2>
+                <p class="section-intro">En la narrativa tradicional un acontecimiento sirve al personaje. Lo impersonal
+                    lo libera del sujeto humano.</p>
+            </div>
+
+            <!-- Split comparison -->
+            <div class="split-visual animate-in">
+                <div class="split-side split--before">
+                    <div class="split-badge badge--red">Antes</div>
+                    <div class="split-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round">
+                            <circle cx="12" cy="7" r="4" />
+                            <path d="M5.5 21a6.5 6.5 0 0113 0" />
+                        </svg>
+                    </div>
+                    <h3>Narrativa Aristotélica</h3>
+                    <p>El acontecimiento existe <em>porque</em> le ocurre a un sujeto y hace avanzar la intriga.</p>
+                    <div class="mini-flow">
+                        <div class="mf-node mf--char">Héroe</div>
+                        <div class="mf-arrow">→</div>
+                        <div class="mf-node mf--event">Suceso</div>
+                        <div class="mf-arrow">→</div>
+                        <div class="mf-node mf--end">Desenlace</div>
+                    </div>
+                    <ul class="split-list">
+                        <li><span class="li-dot dot--red"></span>Todo sirve a la trama</li>
+                        <li><span class="li-dot dot--red"></span>Causa → efecto encadenados</li>
+                        <li><span class="li-dot dot--red"></span>El mundo es un recurso del personaje</li>
+                    </ul>
+                </div>
+                <div class="split-divider">
+                    <div class="split-vs">VS</div>
+                </div>
+                <div class="split-side split--after">
+                    <div class="split-badge badge--teal">Después</div>
+                    <div class="split-icon icon--glow">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M12 2v4m0 12v4m-7.07-14.93l2.83 2.83m8.49 8.49l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.49-8.49l2.83-2.83" />
+                        </svg>
+                    </div>
+                    <h3>Lo Impersonal Moderno</h3>
+                    <p>El acontecimiento <em>no necesita</em> al sujeto. El mundo sensible brilla por sí mismo.</p>
+                    <div class="mini-scatter-img">
+                        <img src="images/halo_luminoso.png" alt="Halo luminoso" class="scatter-illustration">
+                    </div>
+                    <ul class="split-list">
+                        <li><span class="li-dot dot--teal"></span>Liberado de los fines humanos</li>
+                        <li><span class="li-dot dot--teal"></span>«La cosa misma» antes del intelecto</li>
+                        <li><span class="li-dot dot--teal"></span>El mundo adquiere autonomía</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Quote card with illustration -->
+            <div class="quote-card-with-img animate-in">
+                <div class="qci-image">
+                    <img src="images/ruins_time.png" alt="El tiempo sobre la materia — Al faro">
+                </div>
+                <div class="qci-text">
+                    <div class="qc-accent"></div>
+                    <blockquote>«Una tabla que cae con estruendo», «un chal que se desprende», «un cardo que se insinúa
+                        entre las tejas»</blockquote>
+                    <cite>— «Pasa el tiempo», <em>Al faro</em> — Virginia Woolf</cite>
+                    <p class="qc-explain">No son bodas ni muertes. Es el <strong>tiempo mismo</strong> actuando sobre la
+                        materia. Woolf lo llama la <span class="highlight-amber">«lluvia anárquica de átomos»</span> o
+                        el <span class="highlight-cyan">«halo luminoso»</span>.</p>
+                </div>
+            </div>
+
+            <!-- Concept map -->
+            <div class="concept-map animate-in">
+                <div class="cmap">
+                    <div class="cmap-center">
+                        <div class="cmap-core">Acontecimiento<br>Impersonal</div>
+                    </div>
+                    <div class="cmap-branch branch-1">
+                        <div class="cmap-node node--amber"><span class="cn-icon"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v4m0 12v4m-7.07-14.93l2.83 2.83m8.49 8.49l2.83 2.83M2 12h4m12 0h4" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg></span><span>Halo luminoso</span></div>
+                    </div>
+                    <div class="cmap-branch branch-2">
+                        <div class="cmap-node node--cyan"><span class="cn-icon"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
+                                </svg></span><span>Lluvia de átomos</span></div>
+                    </div>
+                    <div class="cmap-branch branch-3">
+                        <div class="cmap-node node--rose"><span class="cn-icon"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg></span><span>Tiempo sobre materia</span></div>
+                    </div>
+                    <div class="cmap-branch branch-4">
+                        <div class="cmap-node node--violet"><span class="cn-icon"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                                </svg></span><span>Sin sujeto humano</span></div>
+                    </div>
+                    <div class="cmap-branch branch-5">
+                        <div class="cmap-node node--green"><span class="cn-icon"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="2" y1="12" x2="22" y2="12" />
+                                    <path
+                                        d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                                </svg></span><span>Autonomía del mundo</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 2: OPOSICIONES ========== -->
+    <section id="section-2" class="section section--tinted">
+        <div class="section-glow glow-rose"></div>
+        <div class="container">
+            <div class="section-header animate-in">
+                <div class="section-chip chip--rose">02 — Oposiciones</div>
+                <h2 class="section-title">¿A qué se <span class="gradient-text-rose">oponen</span>?</h2>
+                <p class="section-intro">Dos fuerzas capturan el mundo sensible. El acontecimiento impersonal las
+                    resiste.</p>
+            </div>
+
+            <div class="tyrant-duo">
+                <div class="tyrant-card tyrant--father animate-in">
+                    <div class="tc-glow"></div>
+                    <div class="tc-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                    </div>
+                    <div class="tc-label">Tiranía I — <em>Paterna / Aristotélica</em></div>
+                    <h3>La tiranía de la intriga</h3>
+                    <p>El encadenamiento lógico <strong>causa → efecto</strong> que subordina el mundo sensible a las
+                        acciones de los personajes.</p>
+                    <div class="tc-visual">
+                        <div class="chain-link">Trama</div>
+                        <div class="chain-connector">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                        <div class="chain-link">Personaje</div>
+                        <div class="chain-connector">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                        <div class="chain-link">Propósito</div>
+                    </div>
+                    <div class="tc-tags">
+                        <span class="tag tag--red">Aristóteles</span>
+                        <span class="tag tag--red">Periodismo</span>
+                        <span class="tag tag--red">Consenso</span>
+                    </div>
+                    <div class="tc-example">
+                        <div class="ex-label">Ejemplo</div>
+                        <p>Todo lo que ocurre en la novela <em>debe servir</em> a un propósito narrativo. Un paisaje
+                            solo importa si revela algo del personaje.</p>
+                    </div>
+                </div>
+
+                <div class="tyrant-card tyrant--mother animate-in">
+                    <div class="tc-glow"></div>
+                    <div class="tc-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+                    <div class="tc-label">Tiranía II — <em>Materna / Doméstica</em></div>
+                    <h3>La tiranía doméstica</h3>
+                    <p>Domestica el <strong>«halo luminoso»</strong> reduciéndolo a los «pequeños milagros de la vida
+                        cotidiana».</p>
+                    <div class="tc-visual">
+                        <div class="chain-link">Halo</div>
+                        <div class="chain-connector">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                        <div class="chain-link">Hogar</div>
+                        <div class="chain-connector">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                        <div class="chain-link">Familia</div>
+                    </div>
+                    <div class="tc-tags">
+                        <span class="tag tag--violet">Sra. Ramsay</span>
+                        <span class="tag tag--violet">Lo Doméstico</span>
+                        <span class="tag tag--violet">Lo Cotidiano</span>
+                    </div>
+                    <div class="tc-example">
+                        <div class="ex-label">Ejemplo</div>
+                        <p>La señora Ramsay convierte la belleza del mundo en «milagros» del hogar. Lo impersonal queda
+                            encasillado en el orden familiar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resistance diagram with illustration -->
+            <div class="resistance-diagram animate-in">
+                <h3 class="rd-title">Lo impersonal resiste ambas capturas</h3>
+                <div class="rd-visual">
+                    <div class="rd-force rd-left">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--red)"
+                            stroke-width="2">
+                            <path d="M19 12H5M5 12l7-7M5 12l7 7" />
+                        </svg>
+                        <span>Tiranía de la intriga</span>
+                    </div>
+                    <div class="rd-center">
+                        <img src="images/halo_luminoso.png" alt="Halo luminoso" class="rd-orb-img">
+                        <span>Halo Luminoso</span>
+                    </div>
+                    <div class="rd-force rd-right">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--violet)"
+                            stroke-width="2">
+                            <path d="M5 12h14M19 12l-7-7M19 12l-7 7" />
+                        </svg>
+                        <span>Tiranía doméstica</span>
+                    </div>
+                </div>
+                <p class="rd-caption">El acontecimiento impersonal no se somete ni a la lógica de la trama ni a la
+                    domesticación sentimental.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 3: ESTÉTICA ========== -->
+    <section id="section-3" class="section">
+        <div class="section-glow glow-amber"></div>
+        <div class="container">
+            <div class="section-header animate-in">
+                <div class="section-chip chip--amber">03 — Estética</div>
+                <h2 class="section-title">Fundamentos <span class="gradient-text-amber">Estéticos</span></h2>
+                <p class="section-intro">El fraseo y la expansión de coexistencias</p>
+            </div>
+
+            <!-- Clarissa illustration card -->
+            <div class="illustration-banner animate-in">
+                <img src="images/clarissa_london.png" alt="Clarissa Dalloway camina por Londres">
+                <div class="ib-caption">Clarissa Dalloway pasea por Londres en una mañana de junio</div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline animate-in">
+                <div class="tl-step">
+                    <div class="tl-marker marker--amber">1</div>
+                    <div class="tl-content">
+                        <h4>«No hay tema» — Flaubert</h4>
+                        <p>La novela moderna decreta que <strong>cualquier cosa puede ser materia literaria</strong>.
+                            Todo reside en el estilo, en el <em>fraseo</em>.</p>
+                    </div>
+                </div>
+                <div class="tl-line"></div>
+                <div class="tl-step">
+                    <div class="tl-marker marker--cyan">2</div>
+                    <div class="tl-content">
+                        <h4>El paseo de Clarissa</h4>
+                        <p>En <em>La señora Dalloway</em>, el paseo por Londres opera una <strong>multiplicación
+                                espacial</strong>. Un ruido, un avión, no son de Clarissa: son de todos.</p>
+                    </div>
+                </div>
+                <div class="tl-line"></div>
+                <div class="tl-step">
+                    <div class="tl-marker marker--rose">3</div>
+                    <div class="tl-content">
+                        <h4>La «gran capa» horizontal</h4>
+                        <p>El mundo sensible adquiere <strong>autonomía</strong>. Los personajes coexisten sin ser
+                            absorbidos por una trama central.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Airplane map with illustration -->
+            <div class="airplane-section animate-in">
+                <h3 class="as-title">El aeroplano sobre Londres</h3>
+                <p class="as-sub">Un acontecimiento impersonal conecta conciencias anónimas</p>
+
+                <div class="london-sky">
+                    <img src="images/airplane_london.png" alt="Aeroplano sobre Londres" class="sky-bg-img">
+                    <svg class="sky-trail" viewBox="0 0 800 400" preserveAspectRatio="none">
+                        <path class="smoke-path" d="M50,200 Q200,80 350,200 Q500,320 650,180 Q720,140 780,200"
+                            fill="none" stroke="url(#smokeGrad)" stroke-width="3" stroke-dasharray="8 4" />
+                        <defs>
+                            <linearGradient id="smokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.4" />
+                                <stop offset="50%" stop-color="#ec4899" stop-opacity="0.7" />
+                                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.4" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="sky-node" style="--sx:12%;--sy:42%">
+                        <div class="sn-dot dot-amber"></div>
+                        <div class="sn-card">
+                            <div class="sn-name">Clarissa Dalloway</div>
+                            <div class="sn-quote">«¿Qué están mirando?»</div>
+                        </div>
+                    </div>
+                    <div class="sky-node" style="--sx:35%;--sy:18%">
+                        <div class="sn-dot dot-cyan"></div>
+                        <div class="sn-card">
+                            <div class="sn-name">Emily Coates</div>
+                            <div class="sn-quote">Piensa en las criadas del palacio</div>
+                        </div>
+                    </div>
+                    <div class="sky-node" style="--sx:60%;--sy:60%">
+                        <div class="sn-dot dot-rose"></div>
+                        <div class="sn-card">
+                            <div class="sn-name">Septimus W. Smith</div>
+                            <div class="sn-quote">«Los árboles estaban vivos»</div>
+                        </div>
+                    </div>
+                    <div class="sky-node" style="--sx:80%;--sy:35%">
+                        <div class="sn-dot dot-violet"></div>
+                        <div class="sn-card">
+                            <div class="sn-name">Maisie Johnson</div>
+                            <div class="sn-quote">«Todo parecía muy raro»</div>
+                        </div>
+                    </div>
+                    <div class="sky-node" style="--sx:48%;--sy:78%">
+                        <div class="sn-dot dot-green"></div>
+                        <div class="sn-card">
+                            <div class="sn-name">Sarah Bletchley</div>
+                            <div class="sn-quote">Con su bebé, mirando al Mall</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="as-explanation">
+                    <svg class="as-exp-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="var(--amber)" stroke-width="2">
+                        <path d="M12 2v4m0 12v4m-7.07-14.93l2.83 2.83m8.49 8.49l2.83 2.83M2 12h4m12 0h4" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <p>El ruido del motor y el humo en el cielo <strong>no se concentran en la interioridad de la
+                            protagonista</strong>. El acontecimiento abre el relato a una <em>constelación de
+                            conciencias</em> que coexisten sin jerarquía.</p>
+                </div>
+            </div>
+
+            <!-- Big quote -->
+            <div class="big-quote animate-in">
+                <div class="bq-decoration"><span class="bq-mark">"</span></div>
+                <blockquote>De repente, como un tren sale de un túnel, el aeroplano surgió de entre las nubes de nuevo,
+                    el sonido penetró en los oídos de todos en el Mall, en Green Park, en Piccadilly, en Regent Street,
+                    en Regent's Park, y la franja de humo se curvó, descendió, se disparó hacia lo alto y escribió una
+                    letra tras otra, ¿pero qué palabra escribía?</blockquote>
+                <cite>— Virginia Woolf, <em>La señora Dalloway</em></cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 4: POLÍTICA ========== -->
+    <section id="section-4" class="section section--tinted">
+        <div class="section-glow glow-violet"></div>
+        <div class="container">
+            <div class="section-header animate-in">
+                <div class="section-chip chip--violet">04 — Política</div>
+                <h2 class="section-title">Fundamentos <span class="gradient-text-violet">Políticos</span></h2>
+                <p class="section-intro">La Democracia Sensible y el Sacrificio de Clase</p>
+            </div>
+
+            <!-- Phase A -->
+            <div class="pol-phase phase-demo animate-in">
+                <div class="pp-marker marker--green">A</div>
+                <div class="pp-header">
+                    <h3>La Democracia Sensible</h3>
+                    <p class="pp-tagline">Disolver la jerarquía</p>
+                </div>
+                <div class="pp-body">
+                    <p>Al emancipar el detalle sensible de la trama jerárquica, la ficción moderna <strong>disuelve la
+                            vieja distribución piramidal</strong> de la sociedad.</p>
+                    <div class="transform-visual">
+                        <div class="tv-pyramid">
+                            <div class="tv-layer tv-l1">Aristocracia</div>
+                            <div class="tv-layer tv-l2">Burguesía</div>
+                            <div class="tv-layer tv-l3">Pueblo</div>
+                        </div>
+                        <div class="tv-arrow">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                <path d="M10 30h40M40 20l10 10-10 10" stroke="url(#arrowGrad)" stroke-width="3"
+                                    stroke-linecap="round" />
+                                <defs>
+                                    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%">
+                                        <stop offset="0%" stop-color="#f59e0b" />
+                                        <stop offset="100%" stop-color="#10b981" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="tv-horizontal">
+                            <span class="tv-person p-amber">Clarissa</span>
+                            <span class="tv-person p-rose">Septimus</span>
+                            <span class="tv-person p-cyan">Maisie</span>
+                            <span class="tv-person p-green">Sra. Coates</span>
+                            <span class="tv-person p-violet">Sr. Bowley</span>
+                        </div>
+                    </div>
+                    <div class="pp-insight">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4M12 8h.01" />
+                        </svg>
+                        <p>Reconoce la aptitud de <strong>cualquier persona anónima</strong> — sirvientas, desempleados
+                            — para tener experiencias subjetivas complejas y participar del «halo luminoso».</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase B -->
+            <div class="pol-phase phase-sacrifice animate-in">
+                <div class="pp-marker marker--red">B</div>
+                <div class="pp-header">
+                    <h3>La Injusticia Poética</h3>
+                    <p class="pp-tagline">La Clausura · El Sacrificio de Clase</p>
+                </div>
+                <div class="pp-body">
+                    <!-- Septimus card with portrait -->
+                    <div class="septimus-card">
+                        <div class="sc-portrait">
+                            <img src="images/septimus_portrait.png" alt="Septimus Warren Smith">
+                        </div>
+                        <div class="sc-info">
+                            <h4>Septimus Warren Smith</h4>
+                            <div class="sc-tags">
+                                <span class="stag stag--red">Autodidacta</span>
+                                <span class="stag stag--amber">Clase baja</span>
+                                <span class="stag stag--violet">Veterano</span>
+                                <span class="stag stag--cyan">«Semieducado»</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>Septimus <strong>malinterpreta</strong> los acontecimientos impersonales: cree que los pájaros le
+                        envían <em>mensajes personales</em>. Trata de hacer encajar lo impersonal en un destino
+                        mesiánico.</p>
+
+                    <div class="misinterpret-visual">
+                        <div class="mv-col">
+                            <div class="mv-label label--teal">Lo que ocurre</div>
+                            <div class="mv-item">Gorriones pían</div>
+                            <div class="mv-item">Hojas tiemblan</div>
+                            <div class="mv-item">Nubes se mueven</div>
+                        </div>
+                        <div class="mv-arrows"><span>→</span><span>→</span><span>→</span></div>
+                        <div class="mv-col">
+                            <div class="mv-label label--red">Lo que Septimus cree</div>
+                            <div class="mv-item mv--wrong">«Me hablan a mí»</div>
+                            <div class="mv-item mv--wrong">«Son mensajes para mí»</div>
+                            <div class="mv-item mv--wrong">«Tengo un destino mesiánico»</div>
+                        </div>
+                    </div>
+
+                    <div class="sacrifice-quote-block">
+                        <blockquote>«Los gorriones posados en la valla piaron Septimus, Septimus, cuatro o cinco veces
+                            y, prolongando las notas, comenzó a cantar en griego… que el crimen no existe… que la muerte
+                            no existe.»</blockquote>
+                    </div>
+
+                    <p>Para preservar la «pureza» impersonal, la novela <strong>debe sacrificar a Septimus</strong>. Se
+                        lo entrega a la tiranía de los médicos para que su suicidio selle la obra.</p>
+
+                    <div class="doctor-card">
+                        <svg class="dc-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--red)"
+                            stroke-width="1.5">
+                            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4" />
+                            <path d="M9 9h.01M15 9h.01M9 13h.01M15 13h.01" />
+                        </svg>
+                        <div class="dc-body">
+                            <h5>Sir William Bradshaw</h5>
+                            <p>«Adorando a la proporción, recluía a sus lunáticos, prohibía partos, penalizaba la
+                                desesperación…»</p>
+                            <div class="dc-tags"><span>Proporción</span><span>Control</span><span>Consenso</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paradox card with illustration -->
+            <div class="paradox-card animate-in">
+                <div class="pc-gradient"></div>
+                <div class="pc-content">
+                    <div class="pc-img-wrap">
+                        <img src="images/scales_justice.png" alt="Balanza de justicia" class="pc-illustration">
+                    </div>
+                    <h3>La Gran Paradoja de Rancière</h3>
+                    <div class="pc-columns">
+                        <div class="pc-col pc-justice">
+                            <div class="pcc-badge badge--green">Justicia Estética</div>
+                            <p>Emancipación del detalle sensible. Cualquier vida puede participar del halo luminoso.</p>
+                        </div>
+                        <div class="pc-divider"><span>reposa<br>sobre</span></div>
+                        <div class="pc-col pc-injustice">
+                            <div class="pcc-badge badge--red">Injusticia Política</div>
+                            <p>Sacrificio del autodidacta que pretende apropiarse del halo luminoso.</p>
+                        </div>
+                    </div>
+                    <p class="pc-parallel">Lo mismo que Flaubert le hace a <em>Emma Bovary</em>: la «semieducada» que
+                        malinterpreta la literatura es castigada por la novela misma.</p>
+                </div>
+            </div>
+
+            <!-- Dual quotes -->
+            <div class="dual-quotes animate-in">
+                <div class="dq-card dq--death">
+                    <div class="dq-label">La muerte de Septimus</div>
+                    <blockquote>«No quería morir. La vida era buena. El sol calentaba. ¿Eran solo los seres humanos?
+                        "¡Habéis vencido!", gritó, y se lanzó con violencia sobre la verja.»</blockquote>
+                </div>
+                <div class="dq-card dq--reflection">
+                    <div class="dq-label">La reflexión de Clarissa</div>
+                    <blockquote>«De alguna forma se sintió muy semejante al joven que se había suicidado. Se alegró de
+                        que lo hubiera hecho, de que se lo hubiera jugado todo mientras ellos seguían viviendo.»
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ÁTOMOS DE LO COTIDIANO ========== -->
+    <section id="citas" class="section">
+        <div class="section-glow glow-multi"></div>
+        <div class="container">
+            <div class="section-header animate-in">
+                <div class="section-chip chip--multi">05 — Átomos</div>
+                <h2 class="section-title">Átomos de lo <span class="gradient-text-multi">Cotidiano</span></h2>
+            </div>
+
+            <!-- Preload portrait for 3D scene -->
+            <img id="woolf-portrait-src" src="images/virginia_woolf_portrait.jpg" alt="" style="display:none">
+
+            <!-- 3D Orbiting Atoms Scene -->
+            <div class="atoms-3d-container animate-in" id="atoms-3d-container">
+                <canvas id="atoms-3d-canvas"></canvas>
+                <div class="atoms-center-portrait" aria-hidden="true">
+                    <div class="atoms-center-portrait-core">
+                        <img class="atoms-center-portrait-face atoms-center-portrait-face--front"
+                             src="images/virginia_woolf_portrait.jpg" alt="">
+                        <img class="atoms-center-portrait-face atoms-center-portrait-face--back"
+                             src="images/virginia_woolf_portrait.jpg" alt="">
+                        <span class="atoms-center-portrait-rim"></span>
+                    </div>
+                </div>
+                <!-- Fallback flat layout if Three.js unavailable -->
+                <div class="atoms-field" id="atoms-field" style="display:none;"></div>
+            </div>
+
+            <div class="atoms-legend animate-in">
+                <span class="legend-item"><span class="legend-dot legend-dot--amber"></span>Objeto</span>
+                <span class="legend-item"><span class="legend-dot legend-dot--rose"></span>Persona</span>
+                <span class="legend-item"><span class="legend-dot legend-dot--cyan"></span>Acontecimiento</span>
+                <span class="legend-item"><span class="legend-dot legend-dot--teal"></span>Mixto</span>
+            </div>
+        </div>
+
+        <div class="glass-overlay" id="glass-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+            <div class="glass-backdrop" id="glass-backdrop"></div>
+            <div class="glass-card" id="glass-card">
+                <button class="glass-close" id="glass-close" aria-label="Cerrar pasaje">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round">
+                        <path d="M18 6L6 18M6 6l12 12" />
+                    </svg>
+                </button>
+                <div class="glass-badge" id="glass-badge"></div>
+                <h3 class="glass-title" id="glass-title"></h3>
+                <div class="glass-number" id="glass-number"></div>
+                <blockquote class="glass-passage" id="glass-passage"></blockquote>
+                <div class="glass-nav">
+                    <button class="glass-nav-btn" id="glass-prev" aria-label="Pasaje anterior">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <path d="M19 12H5M5 12l7-7M5 12l7 7" />
+                        </svg>
+                        Anterior
+                    </button>
+                    <button class="glass-nav-btn" id="glass-next" aria-label="Pasaje siguiente">
+                        Siguiente
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <path d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js?v=20260228h"></script>
+</body>
+
+</html>
